@@ -1,0 +1,2 @@
+# ejerciciosdeecuaciones
+ecuaciones 
